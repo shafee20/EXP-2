@@ -63,6 +63,8 @@ Tabulation for Load Test:
 Model graph:
 <img width="1661" height="582" alt="Screenshot 2026-10-07 152920" src="https://github.com/user-attachments/assets/eda98f80-0f5b-4d36-82f6-cf5aa6feddb0" />
 <img width="1280" height="487" alt="WhatsApp Image 2026-12-05 at 12 29 09 PM" src="https://github.com/user-attachments/assets/0d262e17-f938-47fe-8088-f86c393ed115" />
+<img width="1225" height="1600" alt="WhatsApp Image 2026-12-05 at 7 20 27 PM" src="https://github.com/user-attachments/assets/8dcdccb8-97e9-4e67-a340-aa38eecf0508" />
+
 
 MAGNETISATION CHARACTERISTICS:
 
@@ -77,7 +79,7 @@ TABULATION:
 MODEL GRAPH:
 <img width="743" height="361" alt="Screenshot 2026-10-15 084145" src="https://github.com/user-attachments/assets/8184773a-75fb-488d-9dce-2389af404dac" />
 <img width="1280" height="449" alt="WhatsApp Image 2026-12-05 at 12 29 10 PM (1)" src="https://github.com/user-attachments/assets/1d325383-4821-41cf-84e9-52da17ce572d" />
-
+<img width="1265" height="1600" alt="WhatsApp Image 2026-12-05 at 7 20 26 PM" src="https://github.com/user-attachments/assets/d12d6463-be2b-47bf-9c46-8581ffd97cd5" />
 
 
 
