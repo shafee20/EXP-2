@@ -53,18 +53,30 @@ Procedure for Load test:
 LOAD CHARACTERISTICS OF DC MOTOR:
 Tabulation for Open Circuit Test
 
-Tabulation for Load Test:<img width="1878" height="820" alt="Screenshot 2026-10-07 152904" src="https://github.com/user-attachments/assets/ab25daf9-cb7b-409b-80c0-2ae4ed76a5ca" />
-<img width="336" height="382" alt="WhatsApp Image 2026-10-15 at 8 24 46 AM" src="https://github.com/user-attachments/assets/6ba3a9c0-fe32-4334-b6f3-13b36656e73b" />
+Tabulation for Load Test:
+<img width="1878" height="820" alt="Screenshot 2026-10-07 152904" src="https://github.com/user-attachments/assets/ab25daf9-cb7b-409b-80c0-2ae4ed76a5ca" />
+<img width="825" height="1280" alt="WhatsApp Image 2026-12-05 at 12 29 10 PM" src="https://github.com/user-attachments/assets/f6c4ae93-f983-4b00-b906-4894bc341fa2" />
 
-Model graph:<img width="1661" height="582" alt="Screenshot 2026-10-07 152920" src="https://github.com/user-attachments/assets/eda98f80-0f5b-4d36-82f6-cf5aa6feddb0" />
+<img width="336" height="382" alt="WhatsApp Image 2026-10-15 at 8 24 46 AM" src="https://github.com/user-attachments/assets/6ba3a9c0-fe32-4334-b6f3-13b36656e73b" />
+<img width="1280" height="728" alt="WhatsApp Image 2026-12-05 at 12 29 08 PM" src="https://github.com/user-attachments/assets/1b6fa951-e517-4e79-9a1f-98ad4f352191" />
+
+Model graph:
+<img width="1661" height="582" alt="Screenshot 2026-10-07 152920" src="https://github.com/user-attachments/assets/eda98f80-0f5b-4d36-82f6-cf5aa6feddb0" />
+<img width="1280" height="487" alt="WhatsApp Image 2026-12-05 at 12 29 09 PM" src="https://github.com/user-attachments/assets/0d262e17-f938-47fe-8088-f86c393ed115" />
 
 MAGNETISATION CHARACTERISTICS:
 
-OPEN CIRCUIT:<img width="1715" height="755" alt="Screenshot 2026-10-07 153406" src="https://github.com/user-attachments/assets/4cc11665-791f-47b4-9419-df7fc6e3a48d" />
+OPEN CIRCUIT:
+<img width="1715" height="755" alt="Screenshot 2026-10-07 153406" src="https://github.com/user-attachments/assets/4cc11665-791f-47b4-9419-df7fc6e3a48d" />
+<img width="873" height="1280" alt="WhatsApp Image 2026-12-05 at 12 29 11 PM" src="https://github.com/user-attachments/assets/aba458da-852a-4ad3-bfc1-6181a23337c2" />
 
-TABULATION:<img width="380" height="377" alt="Screenshot 2026-10-15 084019" src="https://github.com/user-attachments/assets/7f14910d-cb93-4f50-a718-62b243742960" />
+TABULATION:
+<img width="380" height="377" alt="Screenshot 2026-10-15 084019" src="https://github.com/user-attachments/assets/7f14910d-cb93-4f50-a718-62b243742960" />
+<img width="1280" height="802" alt="WhatsApp Image 2026-12-05 at 12 29 09 PM (1)" src="https://github.com/user-attachments/assets/a71bed3a-58d5-4056-af1c-378ffda76d01" />
 
-MODEL GRAPH:<img width="743" height="361" alt="Screenshot 2026-10-15 084145" src="https://github.com/user-attachments/assets/8184773a-75fb-488d-9dce-2389af404dac" />
+MODEL GRAPH:
+<img width="743" height="361" alt="Screenshot 2026-10-15 084145" src="https://github.com/user-attachments/assets/8184773a-75fb-488d-9dce-2389af404dac" />
+<img width="1280" height="449" alt="WhatsApp Image 2026-12-05 at 12 29 10 PM (1)" src="https://github.com/user-attachments/assets/1d325383-4821-41cf-84e9-52da17ce572d" />
 
 
 
